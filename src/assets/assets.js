@@ -14,7 +14,7 @@ import Realesate from './real estate.jpeg';
 import Vite from './Vite.jpeg';
 import SimonSays from './Simon says.jpeg';
 import NodeJs from './NodeJs.png'
-
+import ChitChat from './Chitchat.png
 
 
 
@@ -35,5 +35,6 @@ Vite,
 NodeJs,
 Realesate,
 SimonSays,
+ChitChat,
 
 };
