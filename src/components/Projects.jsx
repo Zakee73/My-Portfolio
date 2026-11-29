@@ -12,8 +12,8 @@ const Projects = ({darkMode}) => {
         {
             id:1,
             title: 'Chat Application',
-            desc: 'A full featured chat application showcasing dynamic chats with functionality',
-            image: assets.Realesate,
+            desc: 'ChitChat – A seamless real-time messaging platform to connect with people, share moments, and stay in touch',
+            image: assets.ChitChat,
             giturl: "https://github.com/Zakee73/Chitchat.git",
             demourl : "https://chit-chat-eight-psi.vercel.app/",
             tags:['React' , 'Tailwind CSS' , 'Framer-motion']
