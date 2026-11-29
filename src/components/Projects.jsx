@@ -8,6 +8,17 @@ import { ExternalLinkIcon } from 'lucide-react'
 const Projects = ({darkMode}) => {
 
     const projects = [
+
+        {
+            id:1,
+            title: 'Chat Application',
+            desc: 'A full featured chat application showcasing dynamic chats with functionality',
+            image: assets.Realesate,
+            giturl: "https://github.com/Zakee73/Chitchat.git",
+            demourl : "https://chit-chat-eight-psi.vercel.app/",
+            tags:['React' , 'Tailwind CSS' , 'Framer-motion']
+        },
+        
         {
             id:1,
             title: 'Real Estate Website',
@@ -27,15 +38,6 @@ const Projects = ({darkMode}) => {
             tags:['React' , 'Tailwind CSS' , 'Framer-motion']
         },
 
-            {
-            id:3,
-            title: 'Simon-Says-Game Website',
-            desc: 'An interactive memory challenge that test cognitive recall through an escalating sequence of lights',
-            image: assets.SimonSays,
-            giturl : " ",
-            demourl : " ",
-            tags:['React' , 'Tailwind CSS' , 'Framer-motion']
-        },
     ]
   return (
     <section
