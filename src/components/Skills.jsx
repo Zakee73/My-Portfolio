@@ -86,14 +86,7 @@ const Skills = ({darkMode}) => {
              style={{color: darkMode ? 'white ' : "#1f2937"}}
              >{skills.name}</h3>
             </div>
-            <div className='mb-2 flex justify-between items-center '>
-              <span className='font-medium'
-              style={{color:darkMode? "#d1d5db " : "#6b7280"}}
-              
-              >Proficiency </span>
-             
-            <span className='font-bold '>{skills.level}%</span>
-            </div>
+            
             <div className='w-full rounded-full h-3 overflow-hidden '
             style={{backgroundColor : darkMode ? "#374151" : "#e5e7eb"}}
             >
