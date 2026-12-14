@@ -87,16 +87,7 @@ const Skills = ({darkMode}) => {
              >{skills.name}</h3>
             </div>
             
-            <div className='w-full rounded-full h-3 overflow-hidden '
-            style={{backgroundColor : darkMode ? "#374151" : "#e5e7eb"}}
-            >
-              <div className={`h-full rounded-full bg-linear-to-r ${skills.color} transition-all duration-1000 ease-out`}
-              style={{width:`${skills.level}%`}}
-              >
-
-              </div>
-
-            </div>
+            
             <div  className='h-1 rounded-full opacity-70 group-hover:w-full transition-all duration-500 w-1/3'>
 
             </div>
