@@ -53,7 +53,7 @@ const handleNavClick = (itemname) =>{
             whileHover={{scale:1.05}}
             className='flex items-center space-x-2'
             >
-              <span className={'font-bold  text-xl'}>Portfolio <span >.</span></span>
+              <span className={'font-bold  text-xl'}>Portfolio <span ></span></span>
             </motion.a>
             {/* Navigation Items */}
             <div className='hidden text-white lg:flex items-center space-x-6'> 
