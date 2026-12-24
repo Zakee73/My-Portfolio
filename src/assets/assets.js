@@ -15,7 +15,7 @@ import Vite from './Vite.jpeg';
 import SimonSays from './Simon says.jpeg';
 import NodeJs from './NodeJs.png'
 import ChitChat from './Chitchat.png'
-
+import Zimage from './Zakee_img.png'
 
 
 export const assets = {
@@ -36,5 +36,6 @@ NodeJs,
 Realesate,
 SimonSays,
 ChitChat,
+Zimage,
 
 };
