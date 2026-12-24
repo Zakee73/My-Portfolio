@@ -91,7 +91,7 @@ const theme = darkMode ? darkTheme : lightTheme;
       data-aos-delay = '400'>
         <div className='relative sm:w-3/4 lg:w-full '>
            <div className='relative overflow-hidden'>
-            <img src={assets.Avtar1} alt="" className='h-110 w-95' />
+            <img src={assets.Zimage} alt="" className='h-110 w-95' />
            </div>
         </div>
       </div>
